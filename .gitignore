@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+build/
+dist/
+logs/
+*.log
+*.spec
+*.7z
+DownloadGarant/
